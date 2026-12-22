@@ -165,3 +165,34 @@ textarea.field{min-height:90px}
 .health-arrow{font-size:19px;color:#7568dc}
 .health-empty{font-size:13px;color:#7b8799;padding:16px 2px}
 @media(max-width:700px){.relationship-health{padding:17px}.health-heading{display:block}.health-note{display:inline-block;margin-top:10px}.health-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.health-metrics>div{padding:12px}.health-metrics b{font-size:23px}.health-list-head{align-items:flex-start;flex-direction:column}.health-row{align-items:flex-start;flex-wrap:wrap;gap:7px}.health-person{flex-basis:100%}.health-reason,.health-last{min-width:0}.health-arrow{margin-left:auto}}
+
+/* Green relationship-intelligence palette — based on the supplied reference */
+:root{
+  --purple:#58b7a5;
+  --mint:#e7f6ec;
+  --accent:#62c77f;
+  --accent-dark:#278653;
+  --accent-soft:#eaf7ee;
+  --accent-border:#ccebd5;
+}
+.brand-mark{background:linear-gradient(135deg,#83d69a,#3ca96c)}
+.avatar{background:#dff3e5;color:#278653}
+.nav.active{box-shadow:inset 3px 0 #62c77f}
+.eyebrow{color:#399b68}
+h1 span{color:#62c77f}
+.btn.primary{background:#62c77f;border-color:#62c77f;box-shadow:0 4px 10px #62c77f30}
+.btn.primary:hover{background:#4db96f;border-color:#4db96f}
+.stat-icon,.activity-dot,.segment-icon{background:#e8f6ec;color:#32945d}
+.link-btn,.detail-row a{color:#32945d}
+.bar{background:linear-gradient(180deg,#8bd99f,#55bd78)}
+.filter:focus,.searchbox:focus{border-color:#62c77f}
+.person-avatar{background:#e5f4e9;color:#278653}
+.stage-card select:focus,.field:focus{outline:2px solid #bce7c9;border-color:#62c77f}
+.timeline-dot{background:#62c77f;border-color:#e8f6ec}
+.health-note{color:#278653;background:#eaf7ee}
+.health-arrow{color:#32945d}
+.health-metrics>div:first-child b{color:#32945d}
+.segment-card:hover,.health-row:hover{background:#f8fcf9}
+.segment-icon{background:#e8f6ec;color:#32945d}
+.pill.connected{background:#e7f6ec;color:#278653}
+.pulse{background:#62c77f;box-shadow:0 0 0 4px #1c3c2b}
