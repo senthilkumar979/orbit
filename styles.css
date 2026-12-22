@@ -138,3 +138,30 @@ textarea.field{min-height:90px}
 .segment-criteria{display:flex;flex-wrap:wrap;gap:6px}
 .segment-card>.btn{white-space:nowrap}
 @media(max-width:700px){body{font-size:16px}.nav{font-size:14px;justify-content:center;padding:11px 5px}.nav span{font-size:21px;width:28px}.brand-mark{width:36px;height:36px}.content{padding:26px 16px}.segment-intro,.segment-card{align-items:flex-start;flex-direction:column}.segment-card>.btn{width:100%}.drawer{width:100%;padding:22px}.drawer-person h2{font-size:21px}}
+
+/* Relationship intelligence dashboard */
+.relationship-health{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0}
+.health-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.health-heading h3{font:800 20px Manrope;margin:0}
+.health-heading p{font-size:13px;color:#7b8799;line-height:1.55;margin:6px 0 0;max-width:760px}
+.health-note{font-size:11px;color:#7568dc;background:#f2f0ff;border-radius:20px;padding:7px 11px;white-space:nowrap}
+.health-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.health-metrics>div{background:#f8f9fc;border:1px solid #edf0f5;border-radius:10px;padding:15px}
+.health-metrics span{display:block;color:#778397;font-size:12px}
+.health-metrics b{display:block;font:800 27px Manrope;margin-top:7px}
+.health-metrics b.health-alert{color:#c34d4d}
+.health-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #edf0f4;padding-top:18px}
+.health-list-head h4{font:700 15px Manrope;margin:0}
+.health-list-head>span{font-size:11px;color:#929bad}
+.health-list{margin-top:8px}
+.health-row{width:100%;display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:0;border-bottom:1px solid #f0f2f6;padding:13px 5px;cursor:pointer;color:var(--ink)}
+.health-row:hover{background:#fafaff}
+.health-person{flex:1;min-width:0}
+.health-person b,.health-person small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.health-person b{font-size:13px}
+.health-person small{font-size:11px;color:#8c97a8;margin-top:3px}
+.health-reason{font-size:12px;color:#b05b48;min-width:170px}
+.health-last{font-size:12px;color:#788397;min-width:120px}
+.health-arrow{font-size:19px;color:#7568dc}
+.health-empty{font-size:13px;color:#7b8799;padding:16px 2px}
+@media(max-width:700px){.relationship-health{padding:17px}.health-heading{display:block}.health-note{display:inline-block;margin-top:10px}.health-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.health-metrics>div{padding:12px}.health-metrics b{font-size:23px}.health-list-head{align-items:flex-start;flex-direction:column}.health-row{align-items:flex-start;flex-wrap:wrap;gap:7px}.health-person{flex-basis:100%}.health-reason,.health-last{min-width:0}.health-arrow{margin-left:auto}}
