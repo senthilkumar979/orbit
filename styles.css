@@ -196,3 +196,12 @@ h1 span{color:#62c77f}
 .segment-icon{background:#e8f6ec;color:#32945d}
 .pill.connected{background:#e7f6ec;color:#278653}
 .pulse{background:#62c77f;box-shadow:0 0 0 4px #1c3c2b}
+
+/* Relationship signal score */
+.health-score-guide{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;margin:12px 0 4px;background:#f6fbf7;border:1px solid #e1f1e5;border-radius:9px}
+.health-score-guide b{font-size:12px;white-space:nowrap;color:#278653}
+.health-score-guide span{font-size:11px;line-height:1.5;color:#738174}
+.health-score{display:flex;flex-direction:column;align-items:center;min-width:105px}
+.health-score b{font:800 16px Manrope;color:#278653}
+.health-score small{font-size:10px;color:#7a8790;white-space:nowrap}
+@media(max-width:700px){.health-score-guide{flex-direction:column;gap:4px}.health-score{align-items:flex-start;min-width:0;margin-left:auto}.health-row{column-gap:12px}}
