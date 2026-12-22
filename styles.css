@@ -69,3 +69,6 @@ td{font-size:13px;padding:15px 18px}
 .toast{font-size:13px;padding:13px 18px}
 footer{font-size:11px}
 @media(max-width:700px){.sidebar{width:64px}.content{padding:25px 16px}.page-head p{font-size:13px}.stats{gap:10px}.stat{padding:14px}.stat-top{font-size:11px}.stat strong{font-size:23px}.stat small{font-size:10px}.toolbar .result-count{font-size:11px}.drawer{padding:22px}}
+
+.overdue{background:#ffeded;color:#c34d4d}
+@media(min-width:1200px){.content{max-width:1640px}.sidebar{width:274px}.nav{font-size:15px}.content{padding-left:48px;padding-right:48px}}
